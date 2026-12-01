@@ -1,7 +1,7 @@
 # Team A
 
 ## About
-Students in STEM from 9-Potassium under CS Adviser Kyle Enorio.
+Students in STEM from 9-Potassium under CS Course Introduction to Computing Adviser Kyle Enorio.
 
 ## Members
 | Name | Role | GitHub Username |

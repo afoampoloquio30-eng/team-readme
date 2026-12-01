@@ -6,8 +6,8 @@ Students in STEM from 9-Potassium under CS Course Introduction to Computing Advi
 ## Members
 | Name | Role | GitHub Username |
 | :---: | :---: | :---: |
-| Alexis Ampoloquio | Student A | (https://github.com/afoampoloquio30-eng) |
-| Aira Agustin | Student B | (https://github.com/akagustin30-str-method) |
+| Alexis Ampoloquio | Student A | [Alexis A.](https://github.com/afoampoloquio30-eng) |
+| Aira Agustin | Student B | [Aira A.](https://github.com/akagustin30-str-method) |
 
 ## Tools We Use
 - VS Code

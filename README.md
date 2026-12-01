@@ -9,6 +9,13 @@ Students in STEM from 9-Potassium under CS Course Introduction to Computing Advi
 | Alexis Ampoloquio | Student A | (https://github.com/afoampoloquio30-eng) |
 | Aira Agustin | Student B | (https://github.com/akagustin30-str-method) |
 
+## Meeting Schedule
+| Days | Time | 
+| :---: | :---: |
+| Monday| 13:35-14:25 |
+| Tuesday | 13:35-14:25 |
+| Thursday | 13:35-14:25 |
+
 ## Contact
 Ask us questions through the Issues tab.
 

@@ -1,7 +1,7 @@
 # Team A
 
 ## About
-This repository is for our branching and merge conflict activity.
+Students from 9-Potassium.
 
 ## Members
 | Name | Role | GitHub Username |

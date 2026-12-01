@@ -13,6 +13,6 @@ This repository is for our branching and merge conflict activity.
 Ask us questions through the Issues tab.
 
 ## Learning Goals
--**Practice core GitHub Commands**
--**Write Clear README.md files**
--**Collab with pair to form a project accordingly**
+- **Practice core GitHub Commands**
+- **Write Clear README.md files**
+- **Collab with pair to form a project accordingly**

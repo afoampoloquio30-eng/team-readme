@@ -14,6 +14,13 @@ Students in STEM from 9-Potassium under CS Course Introduction to Computing Advi
 - Gemini Code Assist
 - GitHub
 
+## Meeting Schedule
+| Days | Time | 
+| :---: | :---: |
+| Monday| 13:35-14:25 |
+| Tuesday | 13:35-14:25 |
+| Thursday | 13:35-14:25 |
+
 ## Contact
 Ask us questions through the Issues tab.
 

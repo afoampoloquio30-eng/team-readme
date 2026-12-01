@@ -1,7 +1,7 @@
 # Team A
 
 ## About
-This repository is for our branching and merge conflict activity.
+Students in STEM from 9-Potassium under CS Adviser Kyle Enorio.
 
 ## Members
 | Name | Role | GitHub Username |
